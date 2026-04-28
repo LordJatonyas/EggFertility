@@ -1,0 +1,5 @@
+.DS_Store
+.venv
+data/
+models/
+.ipynb_checkpoints/
